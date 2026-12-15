@@ -23,7 +23,7 @@
 2. Ao abrir o arquivo, o Android pede permissão para instalar apps dessa origem. Permita e instale.
 3. Abra o app, busque seu personagem pelo nome e toque em **Fixar**.
 
-Depois disso, o app procura versões novas aqui no GitHub e baixa sozinho. Quando uma estiver pronta, aparece um cartão no Início: toque em **Instalar** e confirme no Android. Seus dados continuam.
+Depois disso, o app avisa no Início quando sair uma versão nova. Toque em **Baixar**, abra o arquivo e instale por cima, sem desinstalar, para manter seus dados.
 
 O app funciona sem a ponte. Sem ela, ficam de fora as moedas, o armazém e a rotina marcada no Questlog.
 
@@ -75,7 +75,7 @@ O programa não tem assinatura digital paga, então o Windows pode mostrar "O Wi
 
 - Não há conta, anúncio nem servidor do Daeva Hub. Favoritos, rotina, objetivos e anotações ficam no seu aparelho.
 - O app consulta os sites listados abaixo. Eles recebem o que qualquer página recebe, como seu IP e o personagem que você buscou.
-- Para se atualizar, o app consulta o GitHub a cada poucas horas, quando está aberto, e confere o SHA-256 do que baixou.
+- Para avisar de versões novas, o app consulta o GitHub a cada poucas horas, quando está aberto.
 - A ponte só responde na sua rede. Depois do pareamento, cada pedido do celular vai assinado com uma chave própria do seu PC.
 - A conexão entre celular e PC não é criptografada. Use numa rede de confiança.
 - Para mostrar nomes e ícones dos itens, a ponte consulta o questlog.gg.

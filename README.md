@@ -6,7 +6,7 @@
 
 **Companheiro de AION 2 para Android**, com uma ponte para Windows que leva moedas, armazém e rotina do PC ao celular.
 
-[Baixar a versão 0.1.0](../../releases/latest) · [O que ele faz](#o-que-ele-faz) · [Ponte do PC](#ponte-do-pc) · [Fontes e créditos](#fontes-e-créditos)
+[Baixar a versão 0.2.0](../../releases/latest) · [O que ele faz](#o-que-ele-faz) · [Ponte do PC](#ponte-do-pc) · [Fontes e créditos](#fontes-e-créditos)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 | Arquivo | Para quê | Precisa de |
 |---|---|---|
-| `DaevaHub-0.1.0.apk` | O app | Android 8.0 ou mais novo |
+| `DaevaHub-0.2.0.apk` | O app | Android 8.0 ou mais novo |
 | `DaevaHubBridge.exe` | A ponte do PC (opcional) | Windows 10 ou 11 e o Questlog Desktop |
 
 1. No celular, abra a [versão mais recente](../../releases/latest) e baixe o APK.

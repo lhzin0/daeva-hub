@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="imagens/capa.jpg" alt="Daeva Hub no celular: Início, Personagens e a janela de uma peça" width="100%" />
+<img src="imagens/capa.jpg" alt="Daeva Hub no celular: Início, perfil e a janela de uma peça" width="100%" />
 
 # Daeva Hub
 
@@ -30,14 +30,28 @@ O app funciona sem a ponte. Sem ela, ficam de fora as moedas, o armazém e a rot
 ## O que ele faz
 
 ### Personagens e perfil
-<img src="imagens/perfil.jpg" alt="Perfil, janela de uma peça e meta da classe" width="100%" />
+<img src="imagens/perfil.jpg" alt="Equipamento, linhas de uma peça e Daevanion" width="100%" />
 
 - Busca por nome e região, com até 6 personagens fixados e troca rápida entre eles.
 - Nível do item e poder, comparados com os melhores jogadores da sua classe e da sua faixa.
 - Cada peça equipada abre uma janela com o que melhorar, em que ordem, e o que os tops usam.
-- Meta dos tops por classe, região e faixa de nível do item.
-- Builds de habilidades para chefe, farm e PvP.
+- Linhas de cada peça: o que rerolar e quais habilidades do build buscar.
+- Tabuleiros de Daevanion com os nós que faltam.
 - Retrato do personagem em tela cheia, para compartilhar ou salvar.
+
+### Skills
+<img src="imagens/skills.jpg" alt="Onde subir as skills, passo a passo de uma skill e builds" width="100%" />
+
+- Onde subir cada skill até o nível dos tops: treino, Daevanion ou peças.
+- Passo a passo de cada skill, com o que já está no máximo e o que falta.
+- Builds de habilidades para chefe, farm e PvP.
+
+### Meta dos tops
+<img src="imagens/meta.jpg" alt="Meta dos tops: equipamento, skills e DPS" width="100%" />
+
+- O que os melhores de cada classe usam, por região e faixa de poder.
+- Equipamento, arcanas, skills e Daevanion mais usados.
+- Seu DPS em cada chefe comparado à média dos tops.
 
 ### Rotina, avisos e novidades
 <img src="imagens/rotina.jpg" alt="Rotina, Agenda e Novidades" width="100%" />
@@ -49,10 +63,10 @@ O app funciona sem a ponte. Sem ela, ficam de fora as moedas, o armazém e a rot
 - Widget da rotina para a tela inicial.
 
 ### Cofre
-<img src="imagens/cofre.jpg" alt="Armazém, mercado e criação de itens" width="100%" />
+<img src="imagens/cofre.jpg" alt="Mercado, objetivos e criação de itens" width="100%" />
 
 - Moedas e armazém do Questlog, pela ponte do PC.
-- Preços do mercado por servidor: o menor anúncio de cada item, não o valor de venda.
+- Preços do mercado do seu servidor e do Mundial: o menor anúncio de cada item, não o valor de venda.
 - Objetivos com o que falta e quanto custa, e receitas de criação com os materiais.
 
 ## Ponte do PC
